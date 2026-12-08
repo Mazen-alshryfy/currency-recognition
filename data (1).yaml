@@ -1,0 +1,51 @@
+names:
+- 100EUR
+- 100PLN
+- 100USD
+- 10EUR
+- 10EURC
+- 10PLN
+- 10PLNGR
+- 10USD
+- 10USDC
+- 1EUR
+- 1EURC
+- 1PLN
+- 1PLNGR
+- 1USD
+- 1USDC
+- 200EUR
+- 200PLN
+- 20EUR
+- 20EURC
+- 20PLN
+- 20PLNGR
+- 20USD
+- 25USDC
+- 2EUR
+- 2EURC
+- 2PLN
+- 2PLNGR
+- 500EUR
+- 500PLN
+- 50EUR
+- 50EURC
+- 50PLN
+- 50PLNGR
+- 50USD
+- 5EUR
+- 5EURC
+- 5PLN
+- 5PLNGR
+- 5USD
+- 5USDC
+nc: 40
+roboflow:
+  license: CC BY 4.0
+  project: currency-recognition-phhhk
+  url: https://universe.roboflow.com/currency-recognition-jvsvt/currency-recognition-phhhk/dataset/4
+  version: 4
+  workspace: currency-recognition-jvsvt
+test: ../test/images
+train: ../train/images
+val: ../valid/images
